@@ -1,28 +1,28 @@
 class Cerne < Formula
   desc "Living documentation for projects built with AI agents"
   homepage "https://github.com/henriquesakata/cerne"
-  version "0.17.2"
+  version "0.17.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/henriquesakata/cerne/releases/download/v0.17.2/cerne_v0.17.2_darwin_arm64"
-      sha256 "d52c106475b117e0b58484620c2e426176543a54117269be4694df6d5980fe79"
+      url "https://github.com/henriquesakata/cerne/releases/download/v0.17.3/cerne_v0.17.3_darwin_arm64"
+      sha256 "1463f34e1c2828ba9da6cd43ec888321c11e3137237658013cfe4e51d77411f6"
     end
     on_intel do
-      url "https://github.com/henriquesakata/cerne/releases/download/v0.17.2/cerne_v0.17.2_darwin_amd64"
-      sha256 "e4ba7b00737fe2b2ac46724f42472a17d150c4c83c19c1dafee02a4862779152"
+      url "https://github.com/henriquesakata/cerne/releases/download/v0.17.3/cerne_v0.17.3_darwin_amd64"
+      sha256 "551702b777b978fe33f12305481c0b88cd299722631b370749b0b1c2b99389a2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/henriquesakata/cerne/releases/download/v0.17.2/cerne_v0.17.2_linux_arm64"
-      sha256 "e39efa8e6492ea124c94f3d0af405fcc98a6c480605e1d85aebfb0a6489f9c43"
+      url "https://github.com/henriquesakata/cerne/releases/download/v0.17.3/cerne_v0.17.3_linux_arm64"
+      sha256 "2480bf1105e325047127cf5cd27e42b80e8a821c976c0a163e7e2ab368d6df37"
     end
     on_intel do
-      url "https://github.com/henriquesakata/cerne/releases/download/v0.17.2/cerne_v0.17.2_linux_amd64"
-      sha256 "eef9f5f840cba1447221c82700a177126ef884631667d7dafcca25813e8f5715"
+      url "https://github.com/henriquesakata/cerne/releases/download/v0.17.3/cerne_v0.17.3_linux_amd64"
+      sha256 "934199047a755160341ea569a60fc8a41094dbacc8c977184f36bc7ec4d14794"
     end
   end
 
